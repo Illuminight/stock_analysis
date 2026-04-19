@@ -1,0 +1,25 @@
+# ═══════════════════════════════════════════════════════════
+# CONFIGURAÇÃO DE CORRETORAS
+# ═══════════════════════════════════════════════════════════
+# Copie este arquivo para brokers.yaml e ajuste conforme seus arquivos.
+# brokers.yaml está no .gitignore — não será commitado.
+#
+# O sistema procurará pelo prefixo do nome do arquivo CSV em history/
+# para identificar a corretora correspondente.
+#
+# Exemplo: arquivo "trades_binance_2024.csv" começa com "trades" → Binance
+
+trade_files:
+  "trades": "Binance"
+  "binance_trades": "Binance"
+  "binance_converts": "Binance"
+  "Second": "Second"
+  "Nu": "NuInvest"
+  "mercadob": "Mercado Bitcoin"
+  "coinbase": "Coinbase"
+
+# Arquivos de Depósitos e Saques (XLSX ou CSV):
+# O sistema detecta automaticamente a corretora pelo prefixo antes de "-Histórico-".
+# Exemplos corretos:
+#   "Binance-Histórico-de-depósitos.xlsx"  → Binance
+#   "Second-Histórico-de-saques.xlsx"      → Second
